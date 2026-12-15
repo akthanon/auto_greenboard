@@ -1,0 +1,11 @@
+# Configuración real (contiene la cookie de sesión — NUNCA se sube)
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Artefactos de pruebas
+e2e_entrega.txt
+*.log

@@ -1,0 +1,6 @@
+{
+  "base_url": "https://tu-moodle.edu.mx",
+  "session_cookie": "MoodleSession=<TU_COOKIE_AQUI>",
+  "upload_repo_id": 5,
+  "max_upload_bytes": 20971520
+}
